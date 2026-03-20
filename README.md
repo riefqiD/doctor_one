@@ -1,21 +1,48 @@
-<<<<<<< HEAD
-# medical_record_apk
-=======
-# doctor_one
+# Doctor One (Flutter App)
 
-A new Flutter project.
+Aplikasi mobile (Flutter) untuk **doctor-centric medical record** yang terhubung ke Supabase.
 
-## Getting Started
+## Tech Stack
 
-This project is a starting point for a Flutter application.
+- Flutter (Dart 3)
+- Supabase (PostgreSQL + Auth + RLS)
+- `supabase_flutter`
+- `flutter_dotenv`
+- `google_sign_in` (Supabase Google provider)
 
-A few resources to get you started if this is your first Flutter project:
+## Project Type: Vibe Coding
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Project ini dikembangkan dengan pendekatan **vibe coding**: iterasi cepat untuk membangun alur end-to-end yang usable, lalu dirapikan bertahap ke standar produksi.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> 2e4b723 (initial commit)
+## Setup
+
+1. Install dependency:
+
+```bash
+flutter pub get
+```
+
+2. Buat `.env` dari template:
+
+```bash
+cp .env.example .env
+```
+
+Isi minimal:
+
+```env
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+GOOGLE_WEB_CLIENT_ID=
+GOOGLE_IOS_CLIENT_ID=
+```
+
+3. Run app:
+
+```bash
+flutter run
+```
+
+## Release APK
+
+APK release (testing) tersedia di halaman GitHub Releases repo ini.

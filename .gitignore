@@ -1,0 +1,32 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Platform specific
+.DS_Store
+
+# Secrets
+.env
+
+# Android SDK artifacts accidentally vendored locally (keep out of git)
+build-tools/
+platform-tools/
+platforms/
+system-images/
+sources/
+emulator/
+ndk/
+cmake/
+licenses/
+.temp/
+
+# Generated plugin files
+.flutter-plugins
+.flutter-plugins-dependencies
